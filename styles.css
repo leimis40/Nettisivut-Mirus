@@ -167,6 +167,14 @@ p { margin: 0 0 1.25rem; }
 .service-intro { margin: 36px auto 0; max-width: 90ch; padding-top: 28px; border-top: 1px solid var(--line); }
 .service-intro .lead { max-width: none; font-size: 1rem; margin: 0; }
 
+/* Substation and grid inspections: white band so the white-background illustration blends in. */
+.substation-section { background: var(--surface); border-top: 1px solid var(--line); }
+.substation-copy { max-width: 70ch; }
+.substation-copy .lead { margin-bottom: 28px; }
+.substation-copy .cta { margin: 0; }
+.substation-figure { margin: 48px 0 0; }
+.substation-figure img { display: block; width: 100%; height: auto; }
+
 /* Measurement evidence: real photograph and a lightweight, readable bar chart. */
 .measured-section { background: var(--color-graphite); color: #dce3e9; }
 .measured-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 72px; align-items: center; }
@@ -328,6 +336,7 @@ input:focus, textarea:focus, select:focus { border-color: var(--primary); outlin
   .service-content > p { min-height: 0; }
   .split, .contact { grid-template-columns: 1fr; gap: 36px; }
   .measured-layout { grid-template-columns: 1fr; gap: 36px; }
+  .substation-figure { margin-top: 36px; }
   .measured-copy p { max-width: 65ch; }
   .measured-visual > img { height: auto; max-height: 370px; object-fit: cover; }
   .section-head { align-items: flex-start; flex-direction: column; gap: 20px; }
@@ -352,6 +361,7 @@ input:focus, textarea:focus, select:focus { border-color: var(--primary); outlin
   .service-image { height: 210px; min-height: 0; }
   .service-content { padding: 24px; }
   .cta .btn { width: 100%; }
+  .substation-figure { margin-top: 28px; }
   .reading-article, article.card[style*="max-width"] { padding: 24px !important; }
   .reading-article p { font-size: 1rem; }
   .reading-article h2 { font-size: 1.4rem; }
